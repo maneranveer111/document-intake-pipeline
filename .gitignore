@@ -1,0 +1,22 @@
+# ---------- Secrets ----------
+.env                # real keys and passwords: NEVER commit
+.env.*              # .env.local, .env.production, etc.
+!.env.example       # the "!" means "except this one": the safe template is allowed
+
+# ---------- Python ----------
+venv/               # the private library box we'll create in backend/
+.venv/
+__pycache__/        # auto-generated speed-up files
+*.pyc               # compiled Python files (the * means "anything")
+.pytest_cache/      # leftovers from running tests
+
+# ---------- Uploaded documents (private customer data) ----------
+backend/uploads/
+
+# ---------- Frontend (later) ----------
+node_modules/       # frontend libraries, rebuilt with "npm install"
+dist/               # frontend build output
+
+# ---------- Operating system junk ----------
+.DS_Store
+Thumbs.db
